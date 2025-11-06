@@ -7,3 +7,8 @@ Remove-Item instance\biblio.db -ErrorAction SilentlyContinue
 
 #para ver las conec de los datos en la app web 
 python -m flask --app app:create_app routes
+
+#para instalar pip por el problema extano 
+python -m pip .... 
+
+
